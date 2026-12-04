@@ -89,6 +89,7 @@ cisco.com
 clamav.net
 classroom.google.com
 claude.ai
+claude.com
 client.wns.windows.com
 clientapi.myteamspeak.com
 clients1.google.com
