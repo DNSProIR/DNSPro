@@ -8,7 +8,6 @@ adobe.com
 adobecc.com
 adobeexchange.com
 adobelogin.com
-ads.google.com
 adwords.com
 adwords.google.com
 aexp-static.com
@@ -40,7 +39,6 @@ analytics.google.com
 android.com
 apache.org
 api.cognitive.microsofttranslator.com
-api.coinbase.com
 api.xb1.warframe.com
 api1.origin.com
 appdynamics.com
@@ -51,7 +49,6 @@ arbiter.xb1.warframe.com
 arcgis.com
 arcgisonline.com
 artbees.net
-as45671.net.au
 asp.net
 atlassian.com
 atlassian.net
@@ -73,7 +70,6 @@ bintray.com
 bitbucket.io
 bitbucket.org
 blockchain.com
-blockchain.info
 blockstream.info
 bluemix.net
 bsigroup.com
@@ -138,8 +134,6 @@ data.flurry.com
 datacamp.com
 datastudio.google.com
 davidesperalta.com
-day.ir
-daz3d.com
 dc.services.visualstudio.com
 dedicatedpanel.com
 deepseek.com
@@ -156,7 +150,6 @@ dillinger.io
 districtm.io
 dl-cdn.alpinelinux.org
 dl.google.com
-dlsdm.com
 dnsmadeeasy.com
 docker.com
 docker.io
@@ -199,7 +192,6 @@ f-secure.com
 fabric.io
 fastly.net
 fastnetmon.com
-fbcdn.net
 fedoraproject.org
 feedly.com
 filehippo.com
@@ -224,13 +216,11 @@ gemini.google.com
 generativelanguage.googleapis.com
 genymotion.com
 getflywheel.com
-gettyimages.com
 github.com
 gitlag.com
 gitlab.com
 globalsign.net
 gns3.com
-googleadservices.com
 googleapis.com
 googletagmanager.com
 googleusercontent.com
@@ -254,7 +244,6 @@ hotjar.com
 howtographql.com
 hpe.com
 html5up.net
-hugedomains.com
 ib.adnxs.com
 ibm.com
 ibtimes.co.in
@@ -333,7 +322,6 @@ nintendo.com
 nintendo.net
 nodesource.com
 nopixel.net
-nordvpn.com
 norton.com
 notebooklm.google.com
 notion.com
@@ -350,7 +338,6 @@ ogslb.com
 olark.com
 ollama.ai
 ollama.com
-onesignal.com
 onetrust.com
 onshape.com
 openai.com
@@ -400,7 +387,6 @@ rage.mp
 rapidtables.com
 raw.githubusercontent.com
 reactnavigation.org
-reddit.com
 redhat.com
 redhat.io
 registry.npmjs.org
@@ -419,7 +405,6 @@ rockstargames.com
 rockylinux.org
 rs.fullstory.com
 safaribooksonline.com
-sanet.st
 savegyd.com
 scdn.co
 schema.org
@@ -433,13 +418,11 @@ sentry.io
 seo-hacker.com
 seoptimer.com
 seoreviewtools.com
-serving-sys.com
 sessions.bugsnag.com
 setaptr.net
 settings-win.data.microsoft.com
 settings.data.microsoft.com
 sheerid.com
-shopify.com
 similarweb.com
 simplemaps.com
 simpli.fi
@@ -451,7 +434,6 @@ sl-reverse.com
 smallseotools.com
 smartertools.com
 snort.org
-softonic.com
 solarwinds.com
 sonatype.com
 songbay.co
@@ -460,7 +442,6 @@ sophosupd.com
 sophosupd.net
 sophosxl.net
 sorbs.net
-soundcloud.com
 sourceforge.net
 specopssoft.com
 spiceworks.com
@@ -474,22 +455,18 @@ suno.com
 support.threattracksecurity.com
 tagmanager.google.com
 talosintelligence.com
-tartecosmetics.com
 tdesktop.com
 teamviewer.com
-techspot.com
 tecmint.com
 telerik.com
 thegeekdiary.com
 themeforest.com
 themeforest.net
-themoviedb.org
 ti.com
 tinify.com
 tinyjpg.com
 tinypng.com
 tiqcdn.com
-tmdb.org
 totalbattle.com
 trueos.org
 truste.com
@@ -520,9 +497,7 @@ webassetscdn.com
 webdesign.org
 wns.notify.trafficmanager.net
 wordfence.com
-wordpress.com
 wordpress.org
-wp.com
 wpall.club
 wpbakery.com
 www3.l.google.com
