@@ -523,3 +523,4 @@ atlassian.com
 opencode.ai
 arena.ai
 colab.dev
+windy.com
