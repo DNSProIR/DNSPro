@@ -1,3 +1,10 @@
+claude.ai
+grok.com
+api.nuget.org
+www.nuget.org
+flutter.dev
+gemini.google.com
+antigravity.google
 check.dnspro.ir
 1e100.net
 3cx.com
