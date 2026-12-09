@@ -520,8 +520,7 @@ colab.dev
 windy.com
 claude.ai
 grok.com
-api.nuget.org
-www.nuget.org
+nuget.org
 flutter.dev
 gemini.google.com
 antigravity.google
