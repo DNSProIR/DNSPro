@@ -1,10 +1,3 @@
-claude.ai
-grok.com
-api.nuget.org
-www.nuget.org
-flutter.dev
-gemini.google.com
-antigravity.google
 check.dnspro.ir
 1e100.net
 3cx.com
@@ -95,7 +88,6 @@ chatgpt.com
 cisco.com
 clamav.net
 classroom.google.com
-claude.ai
 claude.com
 client.wns.windows.com
 clientapi.myteamspeak.com
@@ -220,7 +212,6 @@ gamepass.com
 garmin.com
 gcr.io
 geforce.com
-gemini.google.com
 generativelanguage.googleapis.com
 genymotion.com
 getflywheel.com
@@ -235,7 +226,6 @@ googleusercontent.com
 grafana.com
 graphicriver.net
 graylog.org
-grok.com
 gta.world
 gtld-servers.net
 gtmetrix.com
@@ -355,7 +345,6 @@ openshift.org
 opsshield.com
 optimizely.com
 oracle.com
-oraclecloud.com
 oraclecloud.com
 origin.com
 origin.warframe.com
@@ -522,12 +511,18 @@ stitch.withgoogle.com
 zestyio.com
 zonealarm.com
 cl-mirror.net
-cursor.com
 cursor.ai
 cursor.sh
 flow.google.com
-atlassian.com
 opencode.ai
 arena.ai
 colab.dev
 windy.com
+claude.ai
+grok.com
+api.nuget.org
+www.nuget.org
+flutter.dev
+gemini.google.com
+antigravity.google
+mirrors.almalinux.org
