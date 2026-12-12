@@ -44,7 +44,6 @@ api1.origin.com
 appdynamics.com
 appengine.google.com
 apple.com
-appspot.com
 arbiter.xb1.warframe.com
 arcgis.com
 arcgisonline.com
