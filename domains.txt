@@ -369,6 +369,7 @@ playvalorant.com
 playvig.com
 plesk.com
 plugins.jetbrains.com
+download.jetbrains.com
 poeticoding.com
 psyonix.com
 pypi.org
